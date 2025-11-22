@@ -1,0 +1,15 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+
+# Env files
+.env
+
+# SQLite databases
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+
